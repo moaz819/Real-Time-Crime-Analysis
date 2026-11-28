@@ -1,0 +1,6 @@
+data/raw/*.csv
+*.log
+__pycache__/
+.env
+.idea/
+.vscode/
