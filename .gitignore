@@ -1,6 +1,26 @@
+# Dataset
 data/raw/*.csv
-*.log
+
+# Spark Checkpoints
+spark/checkpoints/
+
+# Python
 __pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
+# Environment variables and secrets
 .env
+.env.*
+
+# IDE
 .idea/
 .vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+spark/output/
